@@ -1,0 +1,12 @@
+{
+  "target": "Court_Appearance_Required",
+  "task": "binary",
+  "train_rows": 98557,
+  "test_rows": 1443,
+  "metrics": {
+    "accuracy": 1.0,
+    "f1": 1.0,
+    "auc": 1.0
+  },
+  "run_date": "2025-11-06T23:52:54.087400"
+}
